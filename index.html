@@ -3,39 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <title>转发中...</title>
-<script>
-(function () {
-  // 需要转发的路径映射
-  var map = {
-    '/backup2/list': 'https://easy.xx/backup2/list',
-    '/backup2/challenge': 'https://easy.xx/backup2/challenge'
-  };
 
-  // 取当前页面路径（去掉 index.html 本身）
-  var path = location.pathname.replace(/\/index\.html$/, '') || '/';
-
-  // 如果访问的是根路径，显示一个简单入口
-  if (path === '/' || path === '') {
-    document.addEventListener('DOMContentLoaded', function () {
-      document.body.innerHTML =
-        '<h2>选择要转发的接口</h2>' +
-        '<p><a href="/backup2/list">/backup2/list</a></p>' +
-        '<p><a href="/backup2/challenge">/backup2/challenge</a></p>' +
-        '<p style="color:#888">注意：浏览器跳转不会携带 POST 请求体。</p>';
-    });
-    return;
-  }
-
-  // 命中映射则跳转
-  if (map[path]) {
-    location.replace(map[path] + location.search);
-  } else {
-    document.addEventListener('DOMContentLoaded', function () {
-      document.body.textContent = '未知路径: ' + path;
-    });
-  }
-})();
-</script>
 </head>
-<body></body>
+<body>
+  12345678
+</body>
 </html>
