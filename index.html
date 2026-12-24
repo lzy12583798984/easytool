@@ -2,10 +2,13 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<title>转发中k...</title>
-
+<title>跳转中...</title>
+<script>
+  // 等价于 302：浏览器拿到页面后立即替换当前地址
+  location.replace('https://www.baidu.com');
+</script>
 </head>
 <body>
-  12345678
+  <p>正在跳转到百度…如果未自动跳转，<a href="https://www.baidu.com">点这里</a>。</p>
 </body>
 </html>
